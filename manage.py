@@ -3,7 +3,7 @@
 import os
 import sys
 
-
+# Tugas RPL Django
 def main():
     """Run administrative tasks."""
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'pengobatan_pasien.settings')
